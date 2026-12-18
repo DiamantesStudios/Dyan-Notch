@@ -4,8 +4,6 @@ A Dynamic Island for Android. Live activities, smooth spring animations, and an 
 
 Download the latest release
 
-Screenshots and a demo video go here. Add them in the repo and link them, for example ![Demo](docs/demo.gif).
-
 Features
 
 • Live activities: calls, timers, stopwatch, music, hotspot, screen recording, delivery and ride, flights, bookings, sports and more.
@@ -38,7 +36,7 @@ Community and support
 
 • Discord: https://discord.gg/Tj7pNTEfe
 • Support the project on Ko-fi: https://ko-fi.com/diamantesstudios
-• Contact: add your email here
+• Contact: NubiaDomingo707@gmail.com
 
 Notes
 
