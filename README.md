@@ -37,6 +37,7 @@ Community and support
 • Discord: https://discord.gg/Tj7pNTEfe
 • Support the project on Ko-fi: https://ko-fi.com/diamantesstudios
 • Contact: NubiaDomingo707@gmail.com
+• telegram: https://t.me/Diamantesstudios 
 
 Notes
 
